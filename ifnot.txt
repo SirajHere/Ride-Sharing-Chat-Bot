@@ -1,0 +1,5 @@
+for @codebase use rm -rf .wwebjs_auth        to remove previous cache
+ and 
+ use killall 'Google Chrome' 
+ and  pkill -f 'Google Chrome'
+ pkill -f "node.*bot.js"

@@ -1,0 +1,54 @@
+2025/07/15-13:31:43.496 13b03 Reusing MANIFEST /Users/shubham/Downloads/9july bot/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/07/15-13:31:43.497 13b03 Recovering log #1217
+2025/07/15-13:31:43.547 13b03 Reusing old log /Users/shubham/Downloads/9july bot/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/001217.log 
+2025/07/15-13:31:45.351 1f903 Level-0 table #1230: started
+2025/07/15-13:31:45.365 1f903 Level-0 table #1230: 750306 bytes OK
+2025/07/15-13:31:45.371 1f903 Delete type=0 #1217
+2025/07/15-13:31:45.372 1f903 Manual compaction at level-0 from '\x00s\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00t\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/07/15-13:31:46.598 1f903 Compacting 1@1 + 9@2 files
+2025/07/15-13:31:46.654 1f903 Generated table #1231@1: 88764 keys, 2240010 bytes
+2025/07/15-13:31:46.708 1f903 Generated table #1232@1: 95330 keys, 2247068 bytes
+2025/07/15-13:31:46.766 1f903 Generated table #1233@1: 100135 keys, 2252631 bytes
+2025/07/15-13:31:46.820 1f903 Generated table #1234@1: 101479 keys, 2253240 bytes
+2025/07/15-13:31:46.864 1f903 Generated table #1235@1: 35947 keys, 2315892 bytes
+2025/07/15-13:31:46.879 1f903 Generated table #1236@1: 3979 keys, 2157419 bytes
+2025/07/15-13:31:46.944 1f903 Generated table #1237@1: 34688 keys, 2227164 bytes
+2025/07/15-13:31:46.996 1f903 Generated table #1238@1: 67140 keys, 2208836 bytes
+2025/07/15-13:31:47.046 1f903 Generated table #1239@1: 83679 keys, 1681891 bytes
+2025/07/15-13:31:47.046 1f903 Compacted 1@1 + 9@2 files => 19584151 bytes
+2025/07/15-13:31:47.052 1f903 compacted to: files[ 0 0 9 0 0 0 0 ]
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1220
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1221
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1223
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1222
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1226
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1227
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1219
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1225
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1230
+2025/07/15-13:31:47.053 1f903 Delete type=2 #1224
+2025/07/15-13:34:00.942 1e903 Level-0 table #1241: started
+2025/07/15-13:34:00.961 1e903 Level-0 table #1241: 1179659 bytes OK
+2025/07/15-13:34:00.969 1e903 Delete type=0 #1229
+2025/07/15-13:34:01.604 13b03 Compacting 1@1 + 9@2 files
+2025/07/15-13:34:01.677 13b03 Generated table #1242@1: 87602 keys, 2237395 bytes
+2025/07/15-13:34:01.726 13b03 Generated table #1243@1: 95320 keys, 2246845 bytes
+2025/07/15-13:34:01.775 13b03 Generated table #1244@1: 99839 keys, 2251827 bytes
+2025/07/15-13:34:01.826 13b03 Generated table #1245@1: 101588 keys, 2255215 bytes
+2025/07/15-13:34:01.863 13b03 Generated table #1246@1: 42476 keys, 2322820 bytes
+2025/07/15-13:34:01.878 13b03 Generated table #1247@1: 4133 keys, 2157636 bytes
+2025/07/15-13:34:01.912 13b03 Generated table #1248@1: 32819 keys, 2224569 bytes
+2025/07/15-13:34:01.951 13b03 Generated table #1249@1: 59582 keys, 2199862 bytes
+2025/07/15-13:34:02.004 13b03 Generated table #1250@1: 94837 keys, 1903610 bytes
+2025/07/15-13:34:02.004 13b03 Compacted 1@1 + 9@2 files => 19799779 bytes
+2025/07/15-13:34:02.008 13b03 compacted to: files[ 0 0 9 0 0 0 0 ]
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1234
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1235
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1237
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1236
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1232
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1233
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1231
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1241
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1238
+2025/07/15-13:34:02.009 13b03 Delete type=2 #1239
