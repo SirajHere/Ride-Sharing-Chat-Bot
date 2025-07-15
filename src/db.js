@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-const MONGODB_URI = 'mongodb+srv://subham:subham@cluster0.auz8t3d.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0';
+const MONGODB_URI = 'mongodb://localhost:27017/mydb';
 
 const connectDB = async () => {
     try {
